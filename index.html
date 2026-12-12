@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="pt-BR" data-type="service" data-view="reception">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
+  <meta name="theme-color" content="#08080A">
+  <meta name="description" content="Diagnóstico inicial da Consultoria Figueiredo nas áreas financeira e de gestão de estoque.">
+  <meta property="og:title" content="Diagnóstico empresarial | Consultoria Figueiredo">
+  <meta property="og:description" content="Formulário de diagnóstico inicial da Consultoria Figueiredo.">
+  <meta property="og:type" content="website">
+  <title>Diagnóstico empresarial | Consultoria Figueiredo</title>
+  <link rel="icon" href="assets/logo-consultoria.jpg" type="image/jpeg">
+  <link rel="preload" href="assets/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="form.js" defer></script>
+  <script src="assets/reception.js" defer></script>
+  <script src="assets/presentation.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5l3 2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 21s7-3.2 7-9V6l-7-3-7 3v6c0 5.8 7 9 7 9Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12m-5-5 5 5 5-5M4 17v3h16v-3"/></symbol>
+  </svg>
+  <a class="skip-link" href="#recepcao">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="progress-track" role="progressbar" aria-label="Progresso do formulário" aria-valuemin="0" aria-valuemax="4" aria-valuenow="1">
+      <span data-progress-fill></span>
+    </div>
+    <div class="site-bar">
+      <a class="brand-link" href="#recepcao" aria-label="Figueiredo Consultoria, página de recepção">
+        <img class="brand-logo" src="assets/logo-consultoria.jpg" alt="" width="1913" height="478">
+      </a>
+      <details class="step-menu">
+        <summary class="progress-label" data-step-counter>Etapa 1 de 4</summary>
+        <nav class="step-nav" aria-label="Etapas do formulário">
+          <ol>
+            <li><button type="button" class="step-link is-current" data-go-step="1" aria-current="step">
+              <span class="step-number">1</span><span class="step-detail">Sua empresa</span>
+            </button></li>
+            <li><button type="button" class="step-link" data-go-step="2" disabled>
+              <span class="step-number">2</span><span class="step-detail">Estrutura da empresa</span>
+            </button></li>
+            <li><button type="button" class="step-link" data-go-step="3" disabled>
+              <span class="step-number">3</span><span class="step-detail">Gestão de estoque</span>
+            </button></li>
+            <li><button type="button" class="step-link" data-go-step="4" disabled>
+              <span class="step-number">4</span><span class="step-detail">Gestão financeira</span>
+            </button></li>
+          </ol>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="reception" id="recepcao" aria-labelledby="reception-title" tabindex="-1">
+      <div class="reception-intro">
+        <p class="reception-brand">Figueiredo Consultoria</p>
+        <h1 id="reception-title">Diagnóstico <em>empresarial</em></h1>
+        <p class="reception-description">A Figueiredo Consultoria atua nas áreas de gestão de estoque e finanças. Este diagnóstico é o primeiro passo para entender como sua empresa funciona e onde ela precisa de apoio.</p>
+        <div class="reception-actions">
+          <a class="button primary" href="#formulario">Iniciar diagnóstico <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <p class="reception-duration"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Cerca de 3 minutos</p>
+        </div>
+        <noscript><p class="field-error">Ative o JavaScript do navegador para preencher o formulário.</p></noscript>
+      </div>
+      <section class="reception-card" aria-labelledby="reception-purpose">
+        <img class="reception-photo" src="assets/escadaria.webp" width="900" height="1125" alt="">
+        <div class="reception-card-copy">
+          <h2 id="reception-purpose">Por que preencher?</h2>
+          <p>As respostas sobre a estrutura da empresa, o estoque e as finanças ajudam a identificar prioridades e a preparar a primeira conversa com a consultoria.</p>
+        </div>
+      </section>
+    </section>
+
+    <div class="form-panel" id="formulario" tabindex="-1" hidden>
+      <h1 class="sr-only" id="intro-title">Diagnóstico empresarial</h1>
+      <p class="sr-only">Preencha as informações abaixo para que possamos entender melhor o seu negócio e identificar as principais necessidades nas áreas financeira e de gestão de estoque. Suas respostas nos ajudarão a oferecer uma consultoria mais personalizada e eficiente.</p>
+      <noscript><p class="field-error">Ative o JavaScript do navegador para preencher o formulário.</p></noscript>
+      <form id="briefing-form" novalidate>
+        <section class="form-step" data-step="1" aria-labelledby="heading-1">
+          <div class="step-context">
+            <h2 id="heading-1" tabindex="-1" data-step-heading>Sobre sua empresa</h2>
+            <p class="sr-only">Todos os campos são obrigatórios.</p>
+          </div>
+          <div class="company-fields">
+            <div class="field" data-question-screen="companyName">
+              <label for="companyName" data-question-label="companyName" data-question-focus tabindex="-1">Nome da <em class="question-emphasis">Empresa</em></label>
+              <input type="text" id="companyName" name="companyName" autocomplete="organization" aria-describedby="companyName-error" required placeholder="Digite sua resposta" enterkeyhint="next">
+              <p class="field-error" id="companyName-error" data-error-for="companyName" hidden></p>
+            </div>
+            <div class="field" data-question-screen="phone">
+              <label for="phone" data-question-label="phone" data-question-focus tabindex="-1">Qual é o seu número de telefone para contato?</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" aria-describedby="phone-error" required placeholder="Digite sua resposta" enterkeyhint="next">
+              <p class="field-error" id="phone-error" data-error-for="phone" hidden></p>
+            </div>
+            <div class="field field-wide" data-question-screen="instagram">
+              <label for="instagram" data-question-label="instagram" data-question-focus tabindex="-1">Qual o Instagram da Empresa?</label>
+              <textarea id="instagram" name="instagram" rows="2" aria-describedby="instagram-error" required placeholder="Digite sua resposta" enterkeyhint="next"></textarea>
+              <p class="field-error" id="instagram-error" data-error-for="instagram" hidden></p>
+            </div>
+            <fieldset class="question-group field-wide" aria-describedby="hasBranch-error" data-question-screen="hasBranch">
+              <legend data-question-label="hasBranch" data-question-focus tabindex="-1">Possui Filial ?</legend>
+              <div class="radio-options">
+                <label class="choice text-choice">
+                  <input type="radio" name="hasBranch" value="Sim" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Sim</span>
+                </label>
+                <label class="choice text-choice">
+                  <input type="radio" name="hasBranch" value="Não" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Não</span>
+                </label>
+              </div>
+              <p class="field-error" id="hasBranch-error" data-error-for="hasBranch" hidden></p>
+            </fieldset>
+          </div>
+          <div class="step-actions step-actions-first">
+            <button class="button primary" type="button" data-next>Continuar <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <span class="keyboard-hint" aria-hidden="true">ou pressione <kbd>Enter ↵</kbd></span>
+          </div>
+        </section>
+
+        <section class="form-step" data-step="2" aria-labelledby="heading-2" hidden>
+          <div class="step-context">
+            <h2 id="heading-2" tabindex="-1" data-step-heading>Estrutura da empresa</h2>
+          </div>
+          <div class="business-groups">
+            <fieldset class="question-group" aria-describedby="companyAge-error" data-question-screen="companyAge">
+              <legend data-question-label="companyAge" data-question-focus tabindex="-1">Quanto tempo tem sua empresa?</legend>
+              <div class="radio-options">
+                <label class="choice text-choice">
+                  <input type="radio" name="companyAge" value="Vou abrir minha empresa" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Vou abrir minha empresa</span>
+                </label>
+                <label class="choice text-choice">
+                  <input type="radio" name="companyAge" value="Menos de 01 ano" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Menos de 01 ano</span>
+                </label>
+                <label class="choice text-choice">
+                  <input type="radio" name="companyAge" value="De 1 a 3 anos" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>De 1 a 3 anos</span>
+                </label>
+                <label class="choice text-choice">
+                  <input type="radio" name="companyAge" value="Mais de 3 anos" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Mais de 3 anos</span>
+                </label>
+              </div>
+              <p class="field-error" id="companyAge-error" data-error-for="companyAge" hidden></p>
+            </fieldset>
+            <fieldset class="question-group" aria-describedby="teamSize-error" data-question-screen="teamSize">
+              <legend data-question-label="teamSize" data-question-focus tabindex="-1">Qual o tamanho da sua equipe?</legend>
+              <div class="radio-options">
+                <label class="choice text-choice">
+                  <input type="radio" name="teamSize" value="Somente Eu" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Somente Eu</span>
+                </label>
+                <label class="choice text-choice">
+                  <input type="radio" name="teamSize" value="De 1 a 5 colaboradores" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>De 1 a 5 colaboradores</span>
+                </label>
+                <label class="choice text-choice">
+                  <input type="radio" name="teamSize" value="Mais de 5 colaboradores" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Mais de 5 colaboradores</span>
+                </label>
+              </div>
+              <p class="field-error" id="teamSize-error" data-error-for="teamSize" hidden></p>
+            </fieldset>
+            <fieldset class="question-group" aria-describedby="hasPartner-error" data-question-screen="hasPartner">
+              <legend data-question-label="hasPartner" data-question-focus tabindex="-1">Possui sócio ?</legend>
+              <div class="radio-options">
+                <label class="choice text-choice">
+                  <input type="radio" name="hasPartner" value="Sim" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Sim</span>
+                </label>
+                <label class="choice text-choice">
+                  <input type="radio" name="hasPartner" value="Não" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Não</span>
+                </label>
+              </div>
+              <p class="field-error" id="hasPartner-error" data-error-for="hasPartner" hidden></p>
+            </fieldset>
+            <fieldset class="question-group" aria-describedby="customerType-error" data-question-screen="customerType">
+              <legend data-question-label="customerType" data-question-focus tabindex="-1">Qual seu tipo de cliente?</legend>
+              <div class="radio-options">
+                <label class="choice text-choice">
+                  <input type="radio" name="customerType" value="Pessoa física" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Pessoa física</span>
+                </label>
+                <label class="choice text-choice">
+                  <input type="radio" name="customerType" value="Pessoa jurídica" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Pessoa jurídica</span>
+                </label>
+                <label class="choice text-choice">
+                  <input type="radio" name="customerType" value="Pessoa física e pessoa jurídica" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Pessoa física e pessoa jurídica</span>
+                </label>
+              </div>
+              <p class="field-error" id="customerType-error" data-error-for="customerType" hidden></p>
+            </fieldset>
+            <fieldset class="question-group field-wide" aria-describedby="monthlyRevenue-error" data-question-screen="monthlyRevenue">
+              <legend data-question-label="monthlyRevenue" data-question-focus tabindex="-1">Faturamento médio mensal da sua empresa?</legend>
+              <div class="radio-options">
+                <label class="choice text-choice">
+                  <input type="radio" name="monthlyRevenue" value="Até R$ 30.000" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Até R$ 30.000</span>
+                </label>
+                <label class="choice text-choice">
+                  <input type="radio" name="monthlyRevenue" value="De R$ 30.001 a R$ 50.000" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>De R$ 30.001 a R$ 50.000</span>
+                </label>
+                <label class="choice text-choice">
+                  <input type="radio" name="monthlyRevenue" value="De R$ 50.001 a R$ 100.000" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>De R$ 50.001 a R$ 100.000</span>
+                </label>
+                <label class="choice text-choice">
+                  <input type="radio" name="monthlyRevenue" value="Acima de R$ 100.000" required>
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Acima de R$ 100.000</span>
+                </label>
+              </div>
+              <p class="field-error" id="monthlyRevenue-error" data-error-for="monthlyRevenue" hidden></p>
+            </fieldset>
+          </div>
+          <div class="step-actions">
+            <button class="button secondary" type="button" data-back><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg> Voltar</button>
+            <button class="button primary" type="button" data-next>Continuar <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <span class="keyboard-hint" aria-hidden="true">ou pressione <kbd>Enter ↵</kbd></span>
+          </div>
+        </section>
+
+        <section class="form-step" data-step="3" aria-labelledby="heading-3" hidden>
+          <div class="step-context">
+            <h2 id="heading-3" tabindex="-1" class="sr-only" data-step-heading>Sobre gestão de estoque</h2>
+          </div>
+          <fieldset class="question-group" data-required data-question-screen="inventoryPractices" aria-describedby="inventoryPractices-error">
+            <legend data-question-label="inventoryPractices" data-question-focus tabindex="-1">SOBRE GESTÃO DE <em class="question-emphasis">ESTOQUE</em></legend>
+            <p class="question-description">Marque uma ou mais situações que se aplicam à sua empresa.</p>
+            <div class="checklist-options">
+              <label class="choice text-choice checkbox-choice">
+                <input type="checkbox" name="inventoryPractices" value="Não utilizo sistema para controle e gestão de estoque.">
+                <span class="choice-marker" aria-hidden="true"></span>
+                <span>Não utilizo sistema para controle e gestão de estoque.</span>
+              </label>
+              <label class="choice text-choice checkbox-choice">
+                <input type="checkbox" name="inventoryPractices" value="Não registro ou acompanho dados como quantidade, custo e valor de venda dos produtos em estoque.">
+                <span class="choice-marker" aria-hidden="true"></span>
+                <span>Não registro ou acompanho dados como quantidade, custo e valor de venda dos produtos em estoque.</span>
+              </label>
+              <label class="choice text-choice checkbox-choice">
+                <input type="checkbox" name="inventoryPractices" value="Não organizo os produtos em categorias ou grupos dentro do estoque.">
+                <span class="choice-marker" aria-hidden="true"></span>
+                <span>Não organizo os produtos em categorias ou grupos dentro do estoque.</span>
+              </label>
+              <label class="choice text-choice checkbox-choice">
+                <input type="checkbox" name="inventoryPractices" value="Não tenho um processo claro para localização e organização física dos produtos no estoque.">
+                <span class="choice-marker" aria-hidden="true"></span>
+                <span>Não tenho um processo claro para localização e organização física dos produtos no estoque.</span>
+              </label>
+              <label class="choice text-choice checkbox-choice">
+                <input type="checkbox" name="inventoryPractices" value="Outros">
+                <span class="choice-marker" aria-hidden="true"></span>
+                <span>Outros</span>
+              </label>
+            </div>
+            <p class="field-error" id="inventoryPractices-error" data-error-for="inventoryPractices" hidden></p>
+          </fieldset>
+          <div class="step-actions">
+            <button class="button secondary" type="button" data-back><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg> Voltar</button>
+            <button class="button primary" type="button" data-next>Continuar <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <span class="keyboard-hint" aria-hidden="true">ou pressione <kbd>Enter ↵</kbd></span>
+          </div>
+        </section>
+
+        <section class="form-step" data-step="4" aria-labelledby="heading-4" hidden>
+          <div class="step-context">
+            <h2 id="heading-4" tabindex="-1" class="sr-only" data-step-heading>Sobre gestão financeira</h2>
+          </div>
+          <div data-question-screen="financePractices">
+            <fieldset class="question-group" data-required aria-describedby="financePractices-error">
+              <legend data-question-label="financePractices" data-question-focus tabindex="-1">SOBRE GESTÃO <em class="question-emphasis">FINANCEIRA</em></legend>
+              <p class="question-description">Marque uma ou mais situações que se aplicam à sua empresa.</p>
+              <div class="checklist-options">
+                <label class="choice text-choice checkbox-choice">
+                  <input type="checkbox" name="financePractices" value="Misturo as finanças da empresa com as finanças pessoais (sem contas separadas).">
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Misturo as finanças da empresa com as finanças pessoais (sem contas separadas).</span>
+                </label>
+                <label class="choice text-choice checkbox-choice">
+                  <input type="checkbox" name="financePractices" value="Não acompanho ou analiso regularmente as taxas cobradas pelas operadoras de cartão.">
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Não acompanho ou analiso regularmente as taxas cobradas pelas operadoras de cartão.</span>
+                </label>
+                <label class="choice text-choice checkbox-choice">
+                  <input type="checkbox" name="financePractices" value="Não realizo conciliação bancária (comparação entre extrato e controle financeiro).">
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Não realizo conciliação bancária (comparação entre extrato e controle financeiro).</span>
+                </label>
+                <label class="choice text-choice checkbox-choice">
+                  <input type="checkbox" name="financePractices" value="Não realizo análise mensal de resultados (lucro, prejuízo, entradas e saídas).">
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Não realizo análise mensal de resultados (lucro, prejuízo, entradas e saídas).</span>
+                </label>
+                <label class="choice text-choice checkbox-choice">
+                  <input type="checkbox" name="financePractices" value="Não acompanho o fluxo de caixa (contas a pagar e a receber).">
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Não acompanho o fluxo de caixa (contas a pagar e a receber).</span>
+                </label>
+                <label class="choice text-choice checkbox-choice">
+                  <input type="checkbox" name="financePractices" value="Não aplico critérios técnicos ou estratégicos para definir o preço dos meus produtos.">
+                  <span class="choice-marker" aria-hidden="true"></span>
+                  <span>Não aplico critérios técnicos ou estratégicos para definir o preço dos meus produtos.</span>
+                </label>
+              </div>
+              <p class="field-error" id="financePractices-error" data-error-for="financePractices" hidden></p>
+            </fieldset>
+            <label class="consent">
+              <input type="checkbox" name="consent" aria-describedby="consent-error" required>
+              <span>Autorizo a Consultoria Figueiredo a usar estes dados para avaliar minha solicitação e entrar em contato.</span>
+            </label>
+            <p class="field-error" id="consent-error" data-error-for="consent" hidden></p>
+            <p class="field-error form-feedback" data-form-feedback role="alert" hidden></p>
+          </div>
+          <div class="step-actions">
+            <button class="button secondary" type="button" data-back><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg> Voltar</button>
+            <button class="button primary" type="submit" data-submit>Enviar diagnóstico <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <span class="keyboard-hint" aria-hidden="true">ou pressione <kbd>Enter ↵</kbd></span>
+          </div>
+        </section>
+      </form>
+
+      <section class="success-panel" id="success-panel" aria-labelledby="success-heading" hidden>
+        <span class="success-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
+        <h2 id="success-heading" tabindex="-1" data-success-heading>Diagnóstico recebido</h2>
+        <p data-success-description></p>
+        <div class="success-actions">
+          <button type="button" class="button primary" data-download>Baixar respostas <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></button>
+          <button type="button" class="button secondary" data-reset>Preencher novamente</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-meta">
+      <p>© 2026 Consultoria Figueiredo</p>
+      <button type="button" class="privacy-link" data-open-privacy>
+        <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> Privacidade
+      </button>
+    </div>
+    <div class="quick-nav" role="group" aria-label="Navegação rápida">
+      <button type="button" aria-label="Voltar à pergunta anterior" title="Voltar à pergunta anterior" data-quick-back disabled><span aria-hidden="true">▲</span></button>
+      <button type="button" aria-label="Avançar para a próxima pergunta" title="Avançar para a próxima pergunta" data-quick-next disabled><span aria-hidden="true">▼</span></button>
+    </div>
+  </footer>
+
+  <dialog id="privacy-dialog" class="privacy-dialog" aria-labelledby="privacy-title">
+    <h2 id="privacy-title">Privacidade</h2>
+    <p>As respostas servem para avaliar sua solicitação e usar os dados de contato que você fornecer para responder.</p>
+    <p>Quando o envio estiver disponível, as respostas serão registradas no servidor do formulário. Você também pode baixar uma cópia para guardar no seu dispositivo.</p>
+    <form method="dialog">
+      <button type="submit" class="button primary">Fechar</button>
+    </form>
+  </dialog>
+</body>
+</html>
