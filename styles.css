@@ -433,6 +433,14 @@ fieldset {
   font-size: 13px;
 }
 
+.question-group:has(.radio-advance-note) legend { margin-bottom: 8px; }
+
+.radio-advance-note {
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
 .field input, .field textarea {
   display: block;
   width: 100%;

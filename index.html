@@ -107,8 +107,9 @@
               <textarea id="instagram" name="instagram" rows="2" aria-describedby="instagram-error" required placeholder="Digite sua resposta" enterkeyhint="next"></textarea>
               <p class="field-error" id="instagram-error" data-error-for="instagram" hidden></p>
             </div>
-            <fieldset class="question-group field-wide" aria-describedby="hasBranch-error" data-question-screen="hasBranch">
+            <fieldset class="question-group field-wide" aria-describedby="hasBranch-advance hasBranch-error" data-question-screen="hasBranch">
               <legend data-question-label="hasBranch" data-question-focus tabindex="-1">Possui Filial ?</legend>
+              <p class="radio-advance-note" id="hasBranch-advance">Escolha uma opção para avançar.</p>
               <div class="radio-options">
                 <label class="choice text-choice">
                   <input type="radio" name="hasBranch" value="Sim" required>
@@ -135,8 +136,9 @@
             <h2 id="heading-2" tabindex="-1" data-step-heading>Estrutura da empresa</h2>
           </div>
           <div class="business-groups">
-            <fieldset class="question-group" aria-describedby="companyAge-error" data-question-screen="companyAge">
+            <fieldset class="question-group" aria-describedby="companyAge-advance companyAge-error" data-question-screen="companyAge">
               <legend data-question-label="companyAge" data-question-focus tabindex="-1">Quanto tempo tem sua empresa?</legend>
+              <p class="radio-advance-note" id="companyAge-advance">Escolha uma opção para avançar.</p>
               <div class="radio-options">
                 <label class="choice text-choice">
                   <input type="radio" name="companyAge" value="Vou abrir minha empresa" required>
@@ -161,8 +163,9 @@
               </div>
               <p class="field-error" id="companyAge-error" data-error-for="companyAge" hidden></p>
             </fieldset>
-            <fieldset class="question-group" aria-describedby="teamSize-error" data-question-screen="teamSize">
+            <fieldset class="question-group" aria-describedby="teamSize-advance teamSize-error" data-question-screen="teamSize">
               <legend data-question-label="teamSize" data-question-focus tabindex="-1">Qual o tamanho da sua equipe?</legend>
+              <p class="radio-advance-note" id="teamSize-advance">Escolha uma opção para avançar.</p>
               <div class="radio-options">
                 <label class="choice text-choice">
                   <input type="radio" name="teamSize" value="Somente Eu" required>
@@ -182,8 +185,9 @@
               </div>
               <p class="field-error" id="teamSize-error" data-error-for="teamSize" hidden></p>
             </fieldset>
-            <fieldset class="question-group" aria-describedby="hasPartner-error" data-question-screen="hasPartner">
+            <fieldset class="question-group" aria-describedby="hasPartner-advance hasPartner-error" data-question-screen="hasPartner">
               <legend data-question-label="hasPartner" data-question-focus tabindex="-1">Possui sócio ?</legend>
+              <p class="radio-advance-note" id="hasPartner-advance">Escolha uma opção para avançar.</p>
               <div class="radio-options">
                 <label class="choice text-choice">
                   <input type="radio" name="hasPartner" value="Sim" required>
@@ -198,8 +202,9 @@
               </div>
               <p class="field-error" id="hasPartner-error" data-error-for="hasPartner" hidden></p>
             </fieldset>
-            <fieldset class="question-group" aria-describedby="customerType-error" data-question-screen="customerType">
+            <fieldset class="question-group" aria-describedby="customerType-advance customerType-error" data-question-screen="customerType">
               <legend data-question-label="customerType" data-question-focus tabindex="-1">Qual seu tipo de cliente?</legend>
+              <p class="radio-advance-note" id="customerType-advance">Escolha uma opção para avançar.</p>
               <div class="radio-options">
                 <label class="choice text-choice">
                   <input type="radio" name="customerType" value="Pessoa física" required>
@@ -219,8 +224,9 @@
               </div>
               <p class="field-error" id="customerType-error" data-error-for="customerType" hidden></p>
             </fieldset>
-            <fieldset class="question-group field-wide" aria-describedby="monthlyRevenue-error" data-question-screen="monthlyRevenue">
+            <fieldset class="question-group field-wide" aria-describedby="monthlyRevenue-advance monthlyRevenue-error" data-question-screen="monthlyRevenue">
               <legend data-question-label="monthlyRevenue" data-question-focus tabindex="-1">Faturamento médio mensal da sua empresa?</legend>
+              <p class="radio-advance-note" id="monthlyRevenue-advance">Escolha uma opção para avançar.</p>
               <div class="radio-options">
                 <label class="choice text-choice">
                   <input type="radio" name="monthlyRevenue" value="Até R$ 30.000" required>

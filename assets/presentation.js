@@ -16,6 +16,7 @@
   let currentIndex = 0;
   let moving = false;
   let forwarding = false;
+  let reviewingRadio = false;
   let wasHidden = form.hidden;
 
   function isBusy() {
@@ -155,6 +156,18 @@
     if (step === screenSteps[index] || originalButton) void moveTo(index, originalButton);
   }
 
+  form.addEventListener("click", (event) => {
+    const option = event.target;
+    const screen = screens[currentIndex];
+    if (!(option instanceof HTMLInputElement) || option.type !== "radio") return;
+    if (moving || isBusy() || !screen.contains(option) || (reviewingRadio && event.detail === 0)) return;
+
+    // Keep the native radio activation and its input/change events ahead of navigation.
+    setTimeout(() => {
+      if (!event.defaultPrevented && option.checked && screen === screens[currentIndex]) moveBy(1);
+    }, 0);
+  });
+
   document.addEventListener("click", (event) => {
     if (forwarding) return;
     if (stepMenu?.open && !stepMenu.contains(event.target)) stepMenu.open = false;
@@ -195,11 +208,16 @@
       stepMenu.querySelector("summary")?.focus();
       return;
     }
+    const target = event.target instanceof Element ? event.target : document.activeElement;
+    if (event.key.startsWith("Arrow") && target.matches('input[type="radio"]')) {
+      // Arrow keys can explore the radio group before the user confirms a choice.
+      reviewingRadio = true;
+      setTimeout(() => { reviewingRadio = false; }, 0);
+      return;
+    }
     if (event.defaultPrevented || event.isComposing || event.keyCode === 229 || event.repeat) return;
     if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
     if (isBusy() || moving || document.querySelector("dialog[open]")) return;
-    const target = event.target instanceof Element ? event.target : document.activeElement;
-
     if (event.key === "Enter") {
       if (target.isContentEditable || target.closest('button, a[href], select, summary, [role="button"]')) return;
       event.preventDefault();
@@ -223,7 +241,7 @@
     if (!option || option.disabled || screen.hidden) return;
 
     event.preventDefault();
-    if (option.type !== "radio" || !option.checked) option.click();
+    option.click();
     option.focus();
   });
 
